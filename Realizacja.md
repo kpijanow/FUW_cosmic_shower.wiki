@@ -21,3 +21,39 @@ Oprogramowanie napisano w języku Python. Całość jest dostępna [tutaj](https
 Na Rys.1 przedstawiono widok okna.
 ![Rys. 1.  Schemat graficznej prezentacji danych, gdzie 1) wykres strumienia mionów na minutę w funkcji czasu, 2) dane o programie oraz średni strumień cząstek zarejestrowanych od rozpoczęcia eksperymentu, 3) wykres  wektora kierunku pęku cząstek ze schematem detektorów odpowiedzialnych za jego wykrycie, 4) histogram kąta zenitalnego wykrytych pęków.](https://writelatex.s3.amazonaws.com/wjzmztfpwfdw/uploads/1328/21811654/1.png?X-Amz-Expires=14400&X-Amz-Date=20180616T082309Z&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAJF667VKUK4OW3LCA/20180616/us-east-1/s3/aws4_request&X-Amz-SignedHeaders=host&X-Amz-Signature=82ea6bb3b87d6c6bd0e9b0eb3b90c6a1c391178739a4999123876edaf92e63d1)
 Rys. 1. Schemat graficznej prezentacji danych, gdzie 1) wykres strumienia mionów na minutę w funkcji czasu, 2) dane o programie oraz średni strumień cząstek zarejestrowanych od rozpoczęcia eksperymentu, 3) wykres  wektora kierunku pęku cząstek ze schematem detektorów odpowiedzialnych za jego wykrycie, 4) histogram kąta zenitalnego wykrytych pęków.
+
+## Przewidywania
+Strumień mionów kosmicznych (o energii powyżej 1 GeV/c) na poziomie morza wynosi 
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=1&space;cm$^{-2}$&space;min$^{-1}$" target="_blank"><img src="https://latex.codecogs.com/gif.latex?1&space;cm$^{-2}$&space;min$^{-1}$" title="1 cm$^{-2}$ min$^{-1}$" /></a>,
+
+
+co przewiduje się obserwować po uwzględnieniu efektywności detektorów oraz efektywności odczytywania danych z DAQ. Z rejestrowanych pęków mionów (koincydencji przynajmniej trzech detektorów) wyznaczony będzie kąt zenitalny <a href="https://www.codecogs.com/eqnedit.php?latex=$\theta$" target="_blank"><img src="https://latex.codecogs.com/gif.latex?$\theta$" title="$\theta$" /></a> przychodzącego mionu, który na ziemi jest proporcjonalny do <a href="https://www.codecogs.com/eqnedit.php?latex=$cos^2&space;\theta$" target="_blank"><img src="https://latex.codecogs.com/gif.latex?$cos^2&space;\theta$" title="$cos^2 \theta$" /></a>. Po zarejestrowaniu odpowiedniej liczby przypadków spodziewamy się obserwować powyższą zależność. Średnia energia mionów kosmicznych na poziomie morza wynosi 
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=\bar{E}_{\mu}&space;\approx&space;4&space;\;&space;GeV" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\bar{E}_{\mu}&space;\approx&space;4&space;\;&space;GeV" title="\bar{E}_{\mu} \approx 4 \; GeV" /></a>
+
+ ale mogą one mieć źródło w różnych energiach cząstek pierwotnych.
+
+## Sprzęt
+
+4 detektory dostarczone przez program QuarkNet zostały przetestowanie i skalibrowane. Napięcia zasilające ustawione na detektorach za pomocą potencjometrów:
+
+*  detektor 1: 0.671 V
+* detektor 2: 0.600 V
+* detektor 3: 0.590 V
+*  detektor 4: 0.620 V
+
+
+pozostałe części:
+
+
+*  4 15-metrowe kable zasilające do detektorów
+*  4 15-metrowe kable BNC
+*  kabel USB raspberry-DAQ
+*  zasilacz 5V
+*  potencjometry do kontroli napięcia zasilającego opakowane w skrzynkę
+*  RaspberryPi z oprogramowaniem
+*  monitor
+*  kabel HDMI
+*  przedłurzacz
+
