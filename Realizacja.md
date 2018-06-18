@@ -15,6 +15,7 @@ umieszczone na suficie podwieszanym, co minimalizuje ryzyko uszkodzenia scyntyla
 * zawieszony na ścianie na wysokości wzroku
 * ustawiony na lub w gablotce
 
+![](https://www.overleaf.com/docs/13111987zvjpnzszkrsj/atts/71680573)
 
 ## Oprogramowanie
 Oprogramowanie napisano w języku Python. Całość jest dostępna [tutaj](https://github.com/kpijanow/FUW\_cosmic\_shower) . Program zakłada na wejściu podłączenie płytki DAQ (do której z kolei podłączone są detektory) przez port USB. Zapewnia odczyt i analizę danych: wyznaczenie średniego strumienia mionów kosmicznych na minutę ze wszystkich cząstek wykrytych od momentu uruchomienia eksperymentu, strumień w w kolejnych minutach (do analizy zmian strumienia o określonych porach dnia), dla pęków mionowych, w wyniku których przynajmniej dwa detektory zarejestrowały cząstki, obliczenie kierunku lotu pęku. Obliczone wartości są graficznie prezentowane w postaci: wykresu strumienia z czasie, wielkości odpowiadającej średniemu strumieniowi, histogramu minimalnej średnicy pęku, histogramu kąta zenitalnego zarejestrowanych pęków oraz schematu detektorów, na którym dla pęków zaznaczone są detektory, które zarejestrowały miony natomiast na osi pionowej w postaci słupka zaznaczony jest czas przyjścia mionu. 
